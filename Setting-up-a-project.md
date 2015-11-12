@@ -1,6 +1,6 @@
 # Setting up a new project
 
-To do what is described in this manual, please make sure your system is setup correctly, as described in [Setting up your computer].
+To do what is described in this manual, please make sure your system is setup correctly, as described in [[Setting up your computer]].
 
 ## Step 1. Download project scaffold from Github
 
