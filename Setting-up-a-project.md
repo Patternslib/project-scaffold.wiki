@@ -32,7 +32,7 @@ After a successful install, it will automatically startup Jekyll* and you can vi
 
 You don’t need `make bundle` each time you want to run the prototype. To just run the prototype if you have already gone through the steps above, just enter `bundle exec jekyll serve --watch --baseurl ‘’ --incremental`.
 
-## Selecting interaction patterns
+## Selecting stock interaction patterns
 
 The base install includes the full Patterns library. This perfect for creating an initial concept design, but you might want to more precisely select which Patterns should go into your bundle so that the JavaScript file doesn’t get to large.
 
@@ -48,3 +48,5 @@ The base install includes the full Patterns library. This perfect for creating a
 
 In the example above, the Pattern ‘Auto submit` is not desired and by commenting it out also excluded from the bundle.
 2. Run the command `make bundle` in your project folder. Your existing bundle should now be updated with the newest settings.
+
+The above explains how to select and deselect stock Patterns. To add your own Patterns, consult the topic '[[Custom Patterns]]'.
