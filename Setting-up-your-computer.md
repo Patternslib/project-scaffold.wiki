@@ -14,21 +14,21 @@ You need ruby version 2 or higher.
 
 * MacOS (fink):
 
-    fink install ruby2
+    ```fink install ruby2```
 
 * MacOS (macports): 
 
-    port install ruby2
+    ```port install ruby2```
 
 * Ubuntu:
 
-    sudo apt-get install ruby2.1
+    ```sudo apt-get install ruby2.1```
 
 ## Bundler
 
 Bundler provides a consistent environment for Ruby projects by tracking and installing the exact gems and versions that are needed. We use it to install our html and css building tools.
 
-    sudo gem install bundler
+    ```sudo gem install bundler```
 
 ## Node package manager
 
