@@ -22,7 +22,7 @@ The scaffold project has a system in place that can download or update from the 
 
 1. Open the project folder in a terminal window and enter: `make all`. You will need to run this command only once. It downloads the Patterns library all the libraries it depends on from patternslib.com and installs it into your project. After a successful install, it will automatically startup Jekyll* and you can view your prototype by entering `localhost:4000` into your browser address bar.    
 
-* Should the process end with a message that includes 'ed: getaddrinfo', then one or more libraries were not downloaded, probably due to a network problem. Just run `make all` again until you don't see this error anymore. 
+*Should the process end with a message that includes `getaddrinfo ENOTFOUND`, then one or more libraries were not downloaded, probably due to a network problem. Just run `make all` again until you don't see this error anymore. 
 
 ## Step 4. Selecting interaction patterns
 
