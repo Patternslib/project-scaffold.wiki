@@ -10,7 +10,7 @@ You need ruby version 2 or higher.
 
 * MacOS (homebrew):
 
-    brew install ruby2.1
+    ```brew install ruby2.1```
 
 * MacOS (fink):
 
