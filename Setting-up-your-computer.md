@@ -8,20 +8,16 @@ This project scaffold puts together your project from html, sass and javascript 
 
 You need ruby version 2 or higher.
 
-* MacOS (homebrew):
-
+* MacOS (homebres):  
     ```brew install ruby2.1```
 
-* MacOS (fink):
-
+* MacOS (fink):  
     ```fink install ruby2```
 
-* MacOS (macports): 
-
+* MacOS (macports):  
     ```port install ruby2```
 
-* Ubuntu:
-
+* Ubuntu:  
     ```sudo apt-get install ruby2.1```
 
 ## Bundler
@@ -35,4 +31,3 @@ Bundler provides a consistent environment for Ruby projects by tracking and inst
 The Node package manager is a tool to download and manage javascript dependencies. We use it to build the patterns bundle.
 
 Download and install the latest version from http://nodejs.org.
-
