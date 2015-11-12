@@ -26,4 +26,8 @@ The scaffold project has a system in place that can download or update from the 
 
 ## Selecting interaction patterns
 
-…
+The base install includes the full Patterns library. This perfect for creating an initial concept design, but you might want to more precisely select which Patterns should go into your bundle so that the JavaScript file doesn't get to large.
+
+1. Open your editor and find and open the file '/bundle-config.js'. In there you'll find a list of all available Patterns. You may deselect Patterns which you don't need by prefixing the respective line in the file with `// `. Here's an example:
+
+    …
