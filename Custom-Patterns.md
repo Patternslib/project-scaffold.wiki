@@ -10,9 +10,8 @@ Consult the [Patterns documentation](http://patternslib.com/creating-a-pattern/)
 
 ## Step 2. Register and call your Pattern
 
-Open the file '/main.js' in your editor.
-
-Pilz knows what to do! …
+1. Open the file '/main.js' in your editor. Create a new line under `paths`, under `// Project Patterns` that contains the name and path to your Pattern. 
+2. Open the file '/bundle-config.js' in your editor. Create a new line under `define([` with the name of your Pattern. This will make sure that your script is included in the bundle.
 
 ## Step 3. Make bundle
 
