@@ -22,7 +22,8 @@ The scaffold project has a system in place that can download or update from the 
 
 1. Open the project folder in a terminal window and enter: `make bundle`. You will need to run this command only once. It downloads the Patterns library all the libraries it depends on from patternslib.com and installs it into your project. 
 
-After a successful install, it will automatically startup Jekyll* and you can view your prototype by entering `localhost:4000` into your browser address bar.    
+2. After a successful install, run jekyll by entering: `bundle exec jekyll serve`
+   and you can view your prototype by entering `localhost:4000` into your browser address bar.    
 
 **You’re in business!**
 
