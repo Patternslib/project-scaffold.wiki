@@ -31,7 +31,7 @@ The scaffold project has a system in place that can download or update from the 
 
 *Should the process end with a message that includes `getaddrinfo ENOTFOUND`, then one or more libraries were not downloaded, most likely due to a network problem. Just run `make bundle` again until you don’t see this error anymore. 
 
-You don’t need `make bundle` each time you want to run the prototype. To just run the prototype if you have already gone through the steps above, just enter `bundle exec jekyll serve --watch --baseurl ‘’ --incremental`.
+You don’t need `make bundle` each time you want to run the prototype. To just run the prototype if you have already gone through the steps above, just enter `bundle exec jekyll serve --watch --baseurl "" --incremental`.
 
 ## Selecting stock interaction patterns
 
