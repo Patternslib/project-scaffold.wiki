@@ -37,8 +37,9 @@ You don’t need `make bundle` each time you want to run the prototype. To just 
 
 The base install includes the full Patterns library. This perfect for creating an initial concept design, but you might want to more precisely select which Patterns should go into your bundle so that the JavaScript file doesn’t get to large.
 
-1. Open your editor and find and open the file ‘/bundle-config.js’. In there you’ll find a list of all available Patterns. You may deselect Patterns which you don’t need by prefixing the respective line in the file with `// `. Here’s an example:
+1. Open your editor and find and open the file `/bundle-config.js`. In there you’ll find a list of all available Patterns. You may deselect Patterns which you don’t need by prefixing the respective line in the file with `// `. Here’s an example:
 
+```
     // You can out comment from these if you don’t need them
     “pat-ajax”,
     “pat-autofocus”,
@@ -46,6 +47,7 @@ The base install includes the full Patterns library. This perfect for creating a
     // “pat-autosubmit”,
     “pat-autosuggest”,
     …
+```
 
 In the example above, the Pattern ‘Auto submit` is not desired and by commenting it out also excluded from the bundle.
 2. Run the command `make bundle` in your project folder. Your existing bundle should now be updated with the newest settings.
